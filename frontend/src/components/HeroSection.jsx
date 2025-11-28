@@ -91,7 +91,7 @@ const HeroSection = () => {
                             View My Work
                         </a>
                         <a
-                            href="/Komal_Singh_Resume.pdf" // Make sure this matches your file name in the /public folder
+                            href="/mern_resume.pdf" // Make sure this matches your file name in the /public folder
                             download="Komal_Singh_Resume.pdf" // This prompts the user to download the file
                             target="_blank" // Opens in a new tab as a fallback
                             rel="noopener noreferrer" // Security best practice for new tabs
